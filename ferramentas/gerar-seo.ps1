@@ -19,9 +19,10 @@ $MERCHANT = @(
   "torre-observador", "torre-monge", "deckbox-energias", "dragao-articulado",
   "case-d20", "case-classes", "torre-de-dados", "torre-dragao", "case-grimorio", "case-retangular",
   "torre-dragao-verde-caveira", "torre-dragao-verde", "torre-arvore", "torre-caveira", "torre-calice",
-  "torre-espiral", "torre-escadaria-branca", "torre-castelo-negro", "torre-sombria"
+  "torre-espiral", "torre-escadaria-branca", "torre-castelo-negro", "torre-sombria",
+  "torre-monolito-gotico", "d20-gigante", "trex-articulado"
 )
-# Fora do feed de propósito: deckbox-pokebola, deckbox-grande (MTG) e deckbox-bandeja (D&D) usam marcas de terceiros;
+# Fora do feed de propósito: deckbox-pokebola, deckbox-bandeja (D&D), bandeja-de-dados (arte D&D) e esqueleto-minecraft usam marcas de terceiros;
 # kit-de-dados não é fabricado pela Amiguotaku.
 # Títulos e descrições só do feed, sem marcas de terceiros (o site continua com os nomes normais)
 $TORRE = "Torre de Dados para RPG em Impressão 3D - Modelo "
@@ -45,6 +46,9 @@ $TITULO_FEED = @{
   "torre-escadaria-branca" = $TORRE + "Escadaria Espiral Grande | Amiguotaku"
   "torre-castelo-negro" = $TORRE + "Castelo Sombrio | Amiguotaku"
   "torre-sombria" = $TORRE + "Torre Sombria | Amiguotaku"
+  "torre-monolito-gotico" = $TORRE + "Monolito Gótico Gigante | Amiguotaku"
+  "d20-gigante" = "Dado D20 Gigante para RPG em Impressão 3D | Amiguotaku"
+  "trex-articulado" = "Dinossauro Articulado em Impressão 3D | Amiguotaku"
 }
 # Peso de envio em kg (estimado; usado na tabela de frete por peso do Merchant)
 $PESO_FEED = @{
@@ -53,6 +57,7 @@ $PESO_FEED = @{
   "torre-de-dados" = "0.4"; "torre-dragao" = "0.8"; "torre-dragao-verde-caveira" = "0.5"; "torre-dragao-verde" = "0.7"
   "torre-arvore" = "0.6"; "torre-caveira" = "0.6"; "torre-calice" = "0.4"; "torre-espiral" = "0.4"
   "torre-escadaria-branca" = "0.6"; "torre-castelo-negro" = "0.8"; "torre-sombria" = "0.5"
+  "torre-monolito-gotico" = "1.2"; "d20-gigante" = "0.3"; "trex-articulado" = "0.15"
 }
 $DESC_FEED = @{
   "deckbox-energias" = "Caixa para deck de cartas TCG impressa em 3D, com tampa de encaixe e símbolos em relevo em amarelo ou laranja. Comporta um deck com sleeves."

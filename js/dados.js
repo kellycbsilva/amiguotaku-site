@@ -140,26 +140,24 @@ window.AMIGU_PRODUTOS = [
     fotos: fotos("dragao-articulado", 5), sumup: "dragao-tres-cabecas", video: "videos/dragao-articulado.mp4"
   },
 
-  /* ---------------- Novos itens 3D (15/11/2026) - aguardando fotos ---------------- */
+  /* ---------------- Novos itens 3D (fotos em 07/12/2026; dragão cobra ainda sem foto) ---------------- */
   {
-    id: "torre-loot-gigante", nome: "Torre Loot gigante", categorias: ["rpg", "3d"], preco: "R$ 300,00", placeholder: true, novo: true,
-    resumo: "Torre de dados gigante, peça de vitrine para a mesa.",
-    descricao: "Torre de dados em tamanho gigante, cheia de detalhes. Peça única para colecionadores e mestres. Fotos em breve."
+    id: "torre-monolito-gotico", nome: "Torre Monolito Gótico", categorias: ["rpg", "3d"], preco: "R$ 350,00", destaque: true, novo: true,
+    resumo: "Torre de dados gigante em estilo gótico, peça de vitrine para a mesa.",
+    descricao: "Torre de dados em tamanho gigante, com arquitetura gótica cheia de detalhes, entrada em arco e espinhos. Peça de destaque para colecionadores e mestres. Quer em alguma cor específica? É só escrever no campo de observação ao finalizar a compra.",
+    fotos: fotos("torre-monolito-gotico", 4), sumup: "torre-monolito-gotico", video: "videos/torre-monolito-gotico.mp4"
   },
   {
-    id: "torre-pequena-caveira", nome: "Torre pequena caveira boca aberta", categorias: ["rpg", "3d"], preco: "R$ 40,00", placeholder: true, novo: true,
-    resumo: "Torre de dados compacta em formato de caveira de boca aberta.",
-    descricao: "Versão pequena da torre caveira, fácil de levar para a mesa. Fotos em breve."
-  },
-  {
-    id: "torre-pequena-dragao", nome: "Torre pequena dragão boca aberta", categorias: ["rpg", "3d"], preco: "R$ 50,00", placeholder: true, novo: true,
-    resumo: "Torre de dados compacta em formato de cabeça de dragão.",
-    descricao: "Versão pequena da torre de dragão de boca aberta. Fotos em breve."
-  },
-  {
-    id: "d20-gigante", nome: "Dado gigante D20", categorias: ["rpg", "3d"], preco: "R$ 49,90", placeholder: true, novo: true,
+    id: "d20-gigante", nome: "Dado gigante D20", categorias: ["rpg", "3d"], preco: "R$ 49,90", novo: true,
     resumo: "D20 gigante impresso em 3D, de montar.",
-    descricao: "Dado D20 em tamanho gigante, impresso em 3D. Fotos em breve."
+    descricao: "Dado D20 em tamanho gigante, impresso em 3D, em várias cores (roxo, preto com dourado, verde menta, azul e mais). Quer em alguma cor específica? É só escrever no campo de observação ao finalizar a compra.",
+    fotos: fotos("d20-gigante", 5), sumup: "dado-gigante-d20", video: "videos/d20-gigante.mp4"
+  },
+  {
+    id: "bandeja-de-dados", nome: "Bandeja de dados", categorias: ["rpg", "3d"], preco: "R$ 45,90", destaque: true, novo: true,
+    resumo: "Bandeja hexagonal para rolar dados sem que eles fujam da mesa.",
+    descricao: "Bandeja de dados hexagonal impressa em 3D, em preto com arte dourada em relevo: dragão, dragão com trançado celta ou logo de RPG. Segura os dados na rolagem e deixa a mesa organizada. Quer em alguma cor ou arte específica? É só escrever no campo de observação ao finalizar a compra.",
+    fotos: fotos("bandeja-de-dados", 5), sumup: "bandeja-de-dados"
   },
   {
     id: "dragao-cobra", nome: "Dragão cobra cristal articulado", categorias: ["3d", "nerd"], preco: "R$ 34,90", placeholder: true, novo: true,
@@ -167,14 +165,16 @@ window.AMIGU_PRODUTOS = [
     descricao: "Dragão articulado impresso em 3D, em várias cores. Ótimo para decorar ou presentear. Fotos em breve."
   },
   {
-    id: "esqueleto-minecraft", nome: "Esqueleto Minecraft articulado", categorias: ["3d", "nerd"], preco: "R$ 34,90", placeholder: true, novo: true,
+    id: "esqueleto-minecraft", nome: "Esqueleto Minecraft articulado", categorias: ["3d", "nerd"], preco: "R$ 34,90", novo: true,
     resumo: "Esqueleto articulado inspirado no Minecraft.",
-    descricao: "Boneco articulado impresso em 3D. Fotos em breve."
+    descricao: "Boneco articulado impresso em 3D, em branco, vermelho e marrom. Quer em alguma cor específica? É só escrever no campo de observação ao finalizar a compra.",
+    fotos: fotos("esqueleto-minecraft", 2), sumup: "esqueleto-minecraft-articulado", video: "videos/esqueleto-minecraft.mp4"
   },
   {
-    id: "trex-articulado", nome: "Dinossauro T-Rex articulado", categorias: ["3d", "nerd"], preco: "R$ 34,90", placeholder: true, novo: true,
-    resumo: "T-Rex articulado impresso em 3D.",
-    descricao: "Dinossauro articulado impresso em 3D, em várias cores. Fotos em breve."
+    id: "trex-articulado", nome: "Dinossauro T-Rex articulado", categorias: ["3d", "nerd"], preco: "R$ 34,90", novo: true,
+    resumo: "Dinossauro articulado impresso em 3D, que mexe o corpo inteiro.",
+    descricao: "Dinossauro articulado impresso em 3D, em verde e cobre metálicos e outras cores. Mexe a cabeça, o corpo e a cauda. Ótimo para decorar ou presentear. Quer em alguma cor específica? É só escrever no campo de observação ao finalizar a compra.",
+    fotos: fotos("trex-articulado", 3), sumup: "dinossauro-t-rex-articulado"
   },
 
   /* ---------------- TCG ---------------- */
@@ -189,12 +189,6 @@ window.AMIGU_PRODUTOS = [
     resumo: "Deck box com arte de Pokébola e personagem na tampa.",
     descricao: "Caixa para deck impressa em 3D com estampa na tampa. Escolha a arte e as cores do seu time. Quer em alguma cor específica? É só escrever no campo de observação ao finalizar a compra.",
     fotos: fotos("deckbox-pokebola", 3), sumup: "deck-box-pokebola"
-  },
-  {
-    id: "deckbox-grande", nome: "Porta Deck MTG Commander com Logo", categorias: ["tcg", "3d"], preco: "R$ 59,90", destaque: true, novo: true,
-    resumo: "Caixa maior para decks grandes, com símbolo em relevo.",
-    descricao: "Deck box de tamanho maior, ideal para decks grandes com sleeves. Tampa de encaixe e símbolo em relevo. Cores a combinar. Quer em alguma cor específica? É só escrever no campo de observação ao finalizar a compra.",
-    fotos: fotos("deckbox-grande", 4), sumup: "porta-deck-mtg-commander-com-logo"
   },
   {
     id: "deckbox-bandeja", nome: "Case D&D", categorias: ["rpg", "3d"], preco: "R$ 40,00", novo: true,
