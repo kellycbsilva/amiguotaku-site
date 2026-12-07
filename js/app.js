@@ -25,6 +25,7 @@
     ["amigurumis.html", "Amigurumis", "amigurumis"],
     ["catalogo.html", "Catálogo", "catalogo"],
     ["encomendas.html", "Encomendas", "encomendas"],
+    ["index.html#eventos", "Agenda", "agenda"],
     ["index.html#sobre", "Sobre", "sobre"]
   ];
   var cat = new URLSearchParams(location.search).get("cat");
@@ -65,6 +66,7 @@
       '<li><a href="catalogo.html?cat=boardgame">Board Games</a></li>' +
       '<li><a href="amigurumis.html">Amigurumis</a></li>' +
       '<li><a href="encomendas.html">Encomendas</a></li>' +
+      '<li><a href="index.html#eventos">Agenda de eventos</a></li>' +
 
       "</ul></div>" +
       "<div><h4>Fale com a gente</h4><ul>" +

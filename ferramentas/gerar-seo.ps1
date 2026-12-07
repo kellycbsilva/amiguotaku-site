@@ -208,7 +208,7 @@ $ldTxt
 
 <script src="js/config.js"></script>
 <script src="js/dados.js"></script>
-<script src="js/app.js?v=20261117"></script>
+<script src="js/app.js?v=20261207"></script>
 <script>
 document.querySelectorAll(".produto-pagina .miniaturas button").forEach(function (b) {
   b.addEventListener("click", function () {
